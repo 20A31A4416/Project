@@ -51,7 +51,7 @@ To use the Hospital Management Software, ensure that you have the following prer
 As it is an open software there is no maintenance or support provided kindly modify the code accourding to your usecase.
 
 ## License
-This software is open for evenyone. Credits _Lokesh, Kousalya, Kavya, Shree_.
+This software is open for evenyone. Credits _Lokesh, Kousalya, Kavya, Sriadhisri_.
 
 ### Screenshots: 
 
